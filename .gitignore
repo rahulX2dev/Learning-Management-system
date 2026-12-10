@@ -9,9 +9,6 @@ build/
 config.bat
 
 # --- security hardening: keep secrets and editor auto-run files out of git ---
-.env
-.env.*
 !.env.example
 !.env.sample
 *.env.bak
-.vscode/tasks.json
